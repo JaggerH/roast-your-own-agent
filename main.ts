@@ -3,6 +3,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The roast itself: one line, 114 characters, roasting my own agent.
+// It promises everything, opens 47 tabs, reads none, and bills for confidence.
 const ROAST =
   "My agent promised to handle everything, so it opened 47 tabs, read none of them, and billed me for the confidence.";
 
